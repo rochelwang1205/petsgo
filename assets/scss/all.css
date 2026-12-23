@@ -48,19 +48,33 @@ table {
   border-spacing: 0;
 }
 
-a {
+nav .search {
+  background-color: #FFF3B4;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.search .button {
+  padding: 12px 50px;
+  font-size: 24px;
+  background-color: #F26835;
+  text-align: center;
+  color: white;
+}
+
+nav a {
   text-decoration: none;
   color: #000;
 }
 
-img {
+nav img {
   vertical-align: middle;
+  width: auto;
 }
 
 nav {
   display: flex;
-  margin-left: 302px;
-  margin-right: 63px;
+  margin-left: 10%;
   max-width: 1920px;
   padding: 64px 0;
   justify-content: space-between;
@@ -72,6 +86,7 @@ nav a img {
 }
 nav .searchBox {
   display: flex;
+  align-items: center;
 }
 nav .searchBox form {
   border-radius: 27px;
@@ -83,6 +98,10 @@ nav .searchBox form input {
   border: none;
   width: 93%;
   background-color: transparent;
+  padding: 0;
+}
+nav .searchBox form img {
+  width: auto;
 }
 nav .navbar {
   display: flex;
@@ -114,19 +133,23 @@ nav .navbar a {
 }
 
 footer {
-  outline: 2px solid red;
   background-color: #F2DA5E;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 156px;
+  justify-content: space-between;
+  margin: 0 auto;
   padding: 104px 120px;
+}
+footer .account, footer .activity, footer .explore {
+  text-align: center;
 }
 footer h5 {
   font-size: 24px;
+  margin-bottom: 32px;
 }
 footer a {
   display: block;
+  margin-bottom: 12px;
 }
 footer a img {
   width: 298px;
@@ -143,53 +166,62 @@ footer .media img {
   font-family: "PingFang TC";
 }
 
-p {
+.location p {
   line-height: 1.75;
 }
 
-.df {
+.location img {
+  width: auto;
+}
+
+.location .df {
   display: flex;
 }
 
-.m0-a {
+.location .m0-a {
   margin: 0 auto;
 }
 
-.orange {
+.location .m-0 {
+  margin: 0;
+}
+
+.location .orange {
   background-color: #F26835;
 }
 
-.pink {
+.location .pink {
   background-color: #F9A5A5;
 }
 
-.yellow {
+.location .yellow {
   background-color: #F2DA5E;
 }
 
-.tiffanny {
+.location .tiffanny {
   background-color: #9AD9C2;
 }
 
-.white {
+.location .white {
   color: #fff;
 }
 
-.button {
+.location .button {
   padding: 16px 0;
   font-size: 24px;
   width: 366px;
   border-radius: 32px;
   background-color: #F26835;
   text-align: center;
+  border: none;
 }
 
-.background {
+.location .background {
   overflow: hidden;
   position: relative;
 }
 
-.circle {
+.location .circle {
   width: 1115px;
   height: 1115px;
   border-radius: 100%;
@@ -200,7 +232,7 @@ p {
   right: -200px;
 }
 
-.cloud1 {
+.location .cloud1 {
   width: 838px;
   height: 838px;
   border-radius: 100%;
@@ -211,7 +243,7 @@ p {
   left: -700px;
 }
 
-.cloud2 {
+.location .cloud2 {
   width: 838px;
   height: 838px;
   border-radius: 100%;
@@ -222,57 +254,60 @@ p {
   left: -360px;
 }
 
-header {
+.location header {
   max-width: 1296px;
-  padding-bottom: 69px;
+  margin-bottom: 69px;
 }
-header .basicInfo {
+.location header .basicInfo {
   justify-content: space-between;
   align-items: center;
   margin: 16px 0;
 }
-header .basicInfo h2 {
+.location header .basicInfo h2 {
   font-size: 60px;
   color: #F26835;
 }
-header .basicInfo .subscripted {
+.location header .basicInfo .subscripted {
   gap: 16px;
 }
-header .basicInfo .subscripted img {
+.location header .basicInfo .subscripted img {
   width: 30px;
+  vertical-align: top;
 }
-header .basicInfo .tags {
+.location header .basicInfo .tags {
   gap: 16px;
+  padding-bottom: 0;
 }
-header .basicInfo .tags p {
+.location header .basicInfo .tags p {
   outline: 3px solid #9AD9C2;
-  padding: 14px 11px;
+  background-color: #fff;
+  padding: 10px 12px;
 }
-header .description {
+.location header .location .description {
   justify-content: space-between;
 }
-header .description .text {
+.location header .location .description .text {
   padding: 36px;
   width: 600px;
   background-color: #fff;
 }
-header .description .contact {
+.location header .location .description .contact {
   padding: 36px;
   border: 1px solid #000;
   width: 600px;
   background-color: #fff;
 }
-header .description .contact p {
+.location header .location .description .contact p {
   margin: 0;
 }
-header .description .contact p a {
+.location header .location .description .contact p a {
   color: #F29544;
 }
-header .description .contact .functions {
+.location header .location .description .contact .functions {
   gap: 64px;
   margin-top: 60px;
 }
-header .description .contact .functions a {
+.location header .location .description .contact .functions a {
   width: 150px;
   background-color: #F26835;
   color: #fff;
@@ -280,23 +315,24 @@ header .description .contact .functions a {
   text-align: center;
 }
 
-.triangleL {
+.location .triangleL {
   width: 0;
   height: 0;
   border-style: solid;
   border-width: 0 44px 76px 44px;
   border-color: transparent transparent #FFF3B4 transparent;
+  margin-top: 72px;
 }
 
-.details {
+.location .details {
   background-color: #FFF3B4;
   border-radius: 0px 400px;
 }
-.details .wrapper {
+.location .details .wrapper {
   max-width: 1296px;
   padding: 76px 0;
 }
-.details .wrapper .rate .triangleO {
+.location .details .wrapper .rate .triangleO {
   width: 0;
   height: 0;
   border-style: solid;
@@ -304,7 +340,7 @@ header .description .contact .functions a {
   margin-right: -20px;
   border-color: transparent #F26835 transparent transparent;
 }
-.details .wrapper .rate .triangleP {
+.location .details .wrapper .rate .triangleP {
   width: 0;
   height: 0;
   border-style: solid;
@@ -312,7 +348,7 @@ header .description .contact .functions a {
   margin-right: -20px;
   border-color: transparent #F9A5A5 transparent transparent;
 }
-.details .wrapper .rate .triangleY {
+.location .details .wrapper .rate .triangleY {
   width: 0;
   height: 0;
   border-style: solid;
@@ -320,7 +356,7 @@ header .description .contact .functions a {
   margin-right: -20px;
   border-color: transparent #F2DA5E transparent transparent;
 }
-.details .wrapper .rate .triangleT {
+.location .details .wrapper .rate .triangleT {
   width: 0;
   height: 0;
   border-style: solid;
@@ -328,126 +364,564 @@ header .description .contact .functions a {
   margin-right: -20px;
   border-color: transparent #9AD9C2 transparent transparent;
 }
-.details .wrapper .rate .rating {
+.location .details .wrapper .rate .rating {
   align-items: center;
   margin-bottom: 80px;
 }
-.details .wrapper .rate .rating img {
+.location .details .wrapper .rate .rating img {
   margin-right: 20px;
 }
-.details .wrapper .rate .user {
+.location .details .wrapper .rate .user {
   gap: 32px;
   border-bottom: 1px solid #707070;
   padding-bottom: 80px;
   padding-top: 40px;
 }
-.details .wrapper .rate .user h5 {
+.location .details .wrapper .rate .user h5 {
   font-size: 24px;
   margin: 0;
 }
-.details .wrapper .rate .user p {
+.location .details .wrapper .rate .user p {
   margin-left: 16px;
   color: #FF0000;
 }
-.details .wrapper .rate .user form input {
+.location .details .wrapper .rate .user form input {
   width: 960px;
   padding: 16px 0;
   border: 1px solid #707070;
   border-radius: 8px;
   text-indent: 16px;
 }
-.details .wrapper .rate .user form label {
+.location .details .wrapper .rate .user form label {
   padding: 16px 18px;
 }
-.details .wrapper .rate .others h3 {
+.location .details .wrapper .rate .others h3 {
   font-size: 48px;
   margin: 65px 0;
   font-weight: bold;
 }
-.details .wrapper .rate .other {
+.location .details .wrapper .rate .other {
   border-radius: 69px;
   padding: 26px 76px;
   align-items: center;
 }
-.details .wrapper .rate .other p {
+.location .details .wrapper .rate .other p {
   margin: 0;
 }
-.details .wrapper .rate .other h5 {
+.location .details .wrapper .rate .other h5 {
   font-size: 24px;
   margin: 0;
   margin-bottom: 16px;
 }
-.details .wrapper .rate .other h5 img {
+.location .details .wrapper .rate .other h5 img {
   margin-left: 40px;
 }
-.details .wrapper .rate .other .ratingTitle {
+.location .details .wrapper .rate .other .ratingTitle {
   align-items: center;
   justify-content: space-between;
 }
 
-.recommendPlace {
+.location .recommendPlace {
   max-width: 1296px;
   padding: 66px 0;
 }
-.recommendPlace h3 {
+.location .recommendPlace h3 {
   font-size: 48px;
   font-weight: bold;
   text-align: center;
   margin-bottom: 64px;
 }
-.recommendPlace .slide {
+.location .recommendPlace .slide {
   justify-content: space-between;
   align-items: baseline;
 }
-.recommendPlace .slide div {
+.location .recommendPlace .slide div {
   text-align: center;
 }
-.recommendPlace .slide div img {
+.location .recommendPlace .slide div img {
   margin-bottom: 24px;
 }
-.recommendPlace .slide div h5 {
+.location .recommendPlace .slide div h5 {
   font-size: 24px;
   margin-bottom: 12px;
 }
-.recommendPlace .slide div h6 img {
+.location .recommendPlace .slide div h6 img {
   margin: 0;
   margin-right: 12px;
 }
 
-.newActivity {
+.location .newActivity {
   max-width: 1296px;
   margin-bottom: 116px;
 }
-.newActivity h3 {
+.location .newActivity h3 {
   font-size: 48px;
   font-weight: bold;
   text-align: center;
   margin-bottom: 64px;
 }
-.newActivity .activities {
+.location .newActivity .activities {
   justify-content: space-between;
   margin-bottom: 72px;
 }
-.newActivity .activities ul {
+.location .newActivity .activities ul {
   width: 380px;
 }
-.newActivity .activities ul li h5 {
+.location .newActivity .activities ul li h5 {
   font-size: 24px;
   color: #F26835;
   font-weight: bold;
   margin: 16px 0;
 }
-.newActivity .activities ul li h6 {
+.location .newActivity .activities ul li h6 {
   margin-right: 12px;
 }
-.newActivity .activities ul li h6 img {
+.location .newActivity .activities ul li h6 img {
   margin-right: 12px;
 }
-.newActivity .activities ul li span {
+.location .newActivity .activities ul li span {
   margin-left: 12px;
 }
-.newActivity .activities ul li p {
+.location .newActivity .activities ul li p {
   border-top: 1px solid #707070;
   padding-top: 12px;
   margin-top: 12px;
+}
+
+.locaS p {
+  line-height: 1.75;
+}
+
+.locaS img {
+  width: auto;
+}
+
+.locaS .df {
+  display: flex;
+}
+
+.locaS .m0-a {
+  margin: 0 auto;
+}
+
+.locaS .m-0 {
+  margin: 0;
+}
+
+.locaS .orange {
+  background-color: #F26835;
+}
+
+.locaS .pink {
+  background-color: #F9A5A5;
+}
+
+.locaS .yellow {
+  background-color: #F2DA5E;
+}
+
+.locaS .tiffanny {
+  background-color: #9AD9C2;
+}
+
+.locaS .white {
+  color: #fff;
+}
+
+.backgroundColorLocaS {
+  background-color: #FFF3B4;
+  width: 100%;
+  height: 940px;
+  position: absolute;
+  z-index: -1;
+  background-image: url("/assets/images/locationSearch/Group 213.png");
+  background-repeat: no-repeat;
+  background-position-x: 80%;
+  background-position-y: 120px;
+}
+
+header.locaS {
+  max-width: 1296px;
+  margin: 0 auto;
+}
+header.locaS h1 {
+  font-size: 48px;
+  font-weight: bold;
+  padding-top: 124px;
+  padding-bottom: 24px;
+}
+header.locaS .tags {
+  padding-bottom: 372px;
+}
+
+main {
+  max-width: 1296px;
+  margin: 0 auto;
+}
+
+.locaS div h2 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 64px;
+}
+
+.locaS div .list {
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 116px;
+}
+.locaS div .list ul {
+  max-width: 380px;
+}
+.locaS div .list ul .photo {
+  position: relative;
+}
+.locaS div .list ul .tags {
+  position: absolute;
+  top: 225px;
+  left: 200px;
+  display: flex;
+  gap: 16px;
+}
+.locaS div .list ul .tags span {
+  background-color: #fff;
+  padding: 10px 12px;
+  outline: 3px solid #9AD9C2;
+  text-align: center;
+}
+.locaS div .list ul .heart {
+  position: absolute;
+  top: 12px;
+  left: 338px;
+}
+.locaS div .list ul h3 {
+  font-size: 24px;
+  color: #F26835;
+  font-weight: bold;
+  padding: 16px 0;
+}
+.locaS div .list ul .info {
+  gap: 12px;
+  align-items: center;
+  padding-bottom: 16px;
+}
+.locaS div .list ul p {
+  padding-top: 16px;
+  border-top: 1px solid #000;
+}
+
+.locationC .df {
+  display: flex;
+}
+.locationC .aic {
+  align-items: center;
+}
+.locationC .jcc {
+  justify-content: center;
+}
+.locationC .jce {
+  justify-content: end;
+}
+.locationC .gap-44 {
+  gap: 44px;
+}
+.locationC .m0-a {
+  margin: 0 auto;
+}
+.locationC .mb-24 {
+  margin-bottom: 24px;
+}
+.locationC .mb-40 {
+  margin-bottom: 40px;
+}
+.locationC .mr-12 {
+  margin-right: 12px;
+}
+.locationC .ml-12 {
+  margin-left: 12px;
+}
+.locationC .mr-24 {
+  margin-right: 24px;
+}
+.locationC .flex-glow {
+  flex-grow: 1;
+}
+.locationC .overflow-h {
+  overflow: hidden;
+}
+.locationC .w-100 {
+  width: 100%;
+}
+.locationC .w-fit {
+  width: 96px;
+}
+.locationC .borderBox {
+  border-radius: 0 27px 27px 0;
+  border: 1px solid #707070;
+}
+.locationC .b-none {
+  border: none;
+}
+.locationC .gray {
+  color: #C4C4C4;
+}
+.locationC .btn {
+  padding: 16px 28px;
+  color: white;
+}
+.locationC .btn-orange {
+  background-color: #F26835;
+}
+.locationC .btn-gray {
+  background-color: #C4C4C4;
+}
+
+.locationC {
+  max-width: 767px;
+  margin: 160px auto;
+}
+.locationC h1 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 52px;
+}
+.locationC div label {
+  background-color: #F2DA5E;
+  padding: 16px;
+  border: 1px solid #707070;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0;
+}
+.locationC div input {
+  line-height: 1.75;
+  flex-grow: 1;
+}
+.locationC img {
+  width: auto;
+}
+.locationC .description {
+  text-indent: 24px;
+  padding: 0;
+  padding-top: 24px;
+  padding-bottom: 220px;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+  display: block;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.container {
+  max-width: 1296px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+hr {
+  margin-bottom: 80px;
+}
+
+label {
+  display: block;
+}
+
+img {
+  width: 100%;
+  vertical-align: middle;
+}
+
+.title {
+  font-size: 24px;
+  line-height: 2;
+}
+
+hr {
+  border: 2px solid #000;
+}
+
+.main {
+  display: flex;
+  margin-bottom: 130px;
+}
+
+.userList {
+  margin-right: 28px;
+}
+
+.userLink {
+  display: block;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  line-height: 1.75;
+  padding: 28px 72px;
+  text-align: center;
+  border: 1px solid #707070;
+  border-top: none;
+}
+
+.userLink:hover,
+.userLink:focus {
+  color: #F29544;
+  border-bottom: 4px solid #F29544;
+}
+
+.userListItem:first-child > a {
+  border-top: 1px solid #707070;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userInfo {
+  border: 1px solid #707070;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  padding: 80px;
+  margin-bottom: 20px;
+}
+
+.userAvatar {
+  margin-right: 80px;
+  width: 166px;
+}
+
+.formInputs {
+  padding-top: 100px;
+  padding-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(50px, 1fr));
+  grid-gap: 1em 2em;
+}
+
+.col-2 {
+  grid-column: span 2;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.userForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label {
+  font-size: 16px;
+  line-height: 1.75;
+  margin-bottom: 8px;
+}
+
+input {
+  font-size: 16px;
+  padding: 16px;
+  border: solid 1px #707070;
+  border-radius: 8px;
+}
+
+.inputBtn {
+  font-size: 16px;
+  line-height: 1.75;
+  padding: 16px 28px;
+  border: none;
+  color: #fff;
+}
+
+.inputBtn:hover {
+  cursor: pointer;
+}
+
+.inputBtnSave {
+  background-color: #F26835;
+  margin-right: 45px;
+}
+
+.inputBtnCancel {
+  background-color: #C4C4C4;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #F2DA5E;
+  padding-top: 104px;
+  padding-bottom: 80px;
+}
+
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerList {
+  display: flex;
+  justify-content: space-between;
+  width: 28%;
+}
+
+.footerTitle {
+  font-size: 24px;
+  line-height: 2;
+  margin-bottom: 32px;
+}
+
+.footerIcons {
+  display: flex;
+  justify-content: space-between;
+  width: 35%;
+}
+
+.footerIconBg {
+  background-color: #fff;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.footerIcon {
+  position: absolute;
+  font-size: 55px;
+  top: 15px;
+  left: 15px;
+}
+
+.userEvenRight {
+  width: 100%;
+}
+
+.userEventItem {
+  display: flex;
+  padding: 28px;
+  border: 1px solid #707070;
+  margin-bottom: 24px;
+}
+
+.userEventItemImg {
+  width: 150px;
+  height: 120px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.userEventLocation {
+  display: flex;
+  align-items: center;
+}
+
+.userEventLocationIcon {
+  width: 24px;
 }/*# sourceMappingURL=all.css.map */
